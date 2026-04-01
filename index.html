@@ -2,588 +2,549 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>AURA Interiors — Transform Your Space</title>
-  <meta name="description" content="AURA Interiors delivers end-to-end interior design for homes, corporate spaces, and restaurants. Elevate your environment with our expert team." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>AshKicker — Quit Smoking, Win Life</title>
+  <meta name="description" content="The most fun way to quit smoking. Track savings, crush cravings, earn achievements." />
+  <meta name="theme-color" content="#0A0E1A" />
   <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body>
+<div id="app">
 
-  <!-- NAV -->
-  <nav id="navbar">
-    <div class="nav-inner">
-      <a href="#" class="logo">AURA<span>Interiors</span></a>
-      <ul class="nav-links">
-        <li><a href="#services">Services</a></li>
-        <li><a href="#portfolio">Portfolio</a></li>
-        <li><a href="#process">Process</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#contact" class="btn-nav">Get a Quote</a></li>
-      </ul>
-      <button class="hamburger" id="hamburger" aria-label="Menu">
-        <span></span><span></span><span></span>
-      </button>
+  <!-- ══════════════════════════════════════════════
+       INTRO — Nandu's Story
+  ══════════════════════════════════════════════ -->
+  <div id="s-intro" class="screen no-nav active">
+    <div class="intro-bg"></div>
+    <button class="skip-btn" onclick="skipIntro()">Skip →</button>
+    <div class="intro-wrap">
+
+      <div class="intro-logo">
+        <div class="logo-mark">🚭</div>
+        <div class="logo-name">Ash<span class="accent">Kicker</span></div>
+        <div class="logo-tag">Quit smoking. Save money. Level up.</div>
+      </div>
+
+      <div class="story-wrap">
+
+        <!-- Panel 1: Cool Nandu smoking -->
+        <div class="story-panel active" data-panel="0">
+          <svg class="nandu-svg" viewBox="0 0 160 180">
+            <!-- body -->
+            <rect x="46" y="108" width="68" height="55" rx="12" fill="#2D3561"/>
+            <!-- head -->
+            <circle cx="80" cy="72" r="42" fill="#D4956B"/>
+            <!-- hair -->
+            <path d="M38 56 Q38 26 80 26 Q122 26 122 56" fill="#1A1A2E"/>
+            <!-- left eyebrow raised -->
+            <path d="M58 52 Q66 48 74 52" stroke="#1A1A2E" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+            <!-- right eyebrow -->
+            <path d="M86 52 Q94 48 102 52" stroke="#1A1A2E" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+            <!-- eyes -->
+            <circle cx="66" cy="64" r="6" fill="#fff"/><circle cx="67" cy="65" r="3.5" fill="#1A1A2E"/>
+            <circle cx="94" cy="64" r="6" fill="#fff"/><circle cx="95" cy="65" r="3.5" fill="#1A1A2E"/>
+            <!-- smirk -->
+            <path d="M70 86 Q80 94 92 88" stroke="#1A1A2E" stroke-width="3" fill="none" stroke-linecap="round"/>
+            <!-- mustache -->
+            <path d="M64 80 Q72 76 80 80 Q88 76 96 80" stroke="#1A1A2E" stroke-width="3" fill="none" stroke-linecap="round"/>
+            <!-- arm + cigarette -->
+            <line x1="114" y1="115" x2="140" y2="100" stroke="#D4956B" stroke-width="8" stroke-linecap="round"/>
+            <rect x="138" y="93" width="14" height="4" rx="2" fill="#f0f0f0"/>
+            <rect x="150" y="91" width="6" height="2" rx="1" fill="#FF8E53"/>
+            <!-- smoke -->
+            <path d="M152 88 Q155 82 152 76 Q149 70 152 64" stroke="#888" stroke-width="1.5" fill="none" opacity=".5" stroke-linecap="round"/>
+            <path d="M156 86 Q160 79 157 73" stroke="#888" stroke-width="1" fill="none" opacity=".3" stroke-linecap="round"/>
+          </svg>
+          <div class="bubble">"Yaar, main Nandu hoon. I smoked 20 cigarettes a day. Thought it made me look cool... 😎"</div>
+          <div class="panel-title">Meet Nandu</div>
+          <div class="panel-sub">Every quitter needs a desi best friend</div>
+        </div>
+
+        <!-- Panel 2: Coughing Nandu -->
+        <div class="story-panel" data-panel="1">
+          <svg class="nandu-svg" viewBox="0 0 160 180">
+            <rect x="46" y="108" width="68" height="55" rx="12" fill="#2D3561"/>
+            <circle cx="80" cy="72" r="42" fill="#D4956B"/>
+            <path d="M38 56 Q38 26 80 26 Q122 26 122 56" fill="#1A1A2E"/>
+            <!-- X eyes -->
+            <line x1="60" y1="58" x2="72" y2="70" stroke="#1A1A2E" stroke-width="3" stroke-linecap="round"/>
+            <line x1="72" y1="58" x2="60" y2="70" stroke="#1A1A2E" stroke-width="3" stroke-linecap="round"/>
+            <line x1="88" y1="58" x2="100" y2="70" stroke="#1A1A2E" stroke-width="3" stroke-linecap="round"/>
+            <line x1="100" y1="58" x2="88" y2="70" stroke="#1A1A2E" stroke-width="3" stroke-linecap="round"/>
+            <!-- open mouth / cough -->
+            <ellipse cx="80" cy="88" rx="12" ry="9" fill="#1A1A2E"/>
+            <!-- mustache -->
+            <path d="M64 80 Q72 76 80 80 Q88 76 96 80" stroke="#1A1A2E" stroke-width="3" fill="none" stroke-linecap="round"/>
+            <!-- sweat drops -->
+            <ellipse cx="42" cy="55" rx="5" ry="7" fill="#5599FF" opacity=".6"/>
+            <ellipse cx="116" cy="48" rx="4" ry="6" fill="#5599FF" opacity=".5"/>
+            <!-- smoke clouds around head -->
+            <text x="22" y="48" font-size="20" opacity=".5">💨</text>
+            <text x="112" y="42" font-size="16" opacity=".4">💨</text>
+            <text x="118" y="68" font-size="12" opacity=".35">💨</text>
+          </svg>
+          <div class="bubble">"Then one day I was coughing like a ceiling fan on turbo speed. My lungs said — BAS! Enough! 😵"</div>
+          <div class="panel-title">The Wake-Up Call</div>
+          <div class="panel-sub">When your body screams STOP</div>
+        </div>
+
+        <!-- Panel 3: Determined Nandu -->
+        <div class="story-panel" data-panel="2">
+          <svg class="nandu-svg" viewBox="0 0 160 180">
+            <rect x="46" y="108" width="68" height="55" rx="12" fill="#2D3561"/>
+            <circle cx="80" cy="72" r="42" fill="#D4956B"/>
+            <path d="M38 56 Q38 26 80 26 Q122 26 122 56" fill="#1A1A2E"/>
+            <!-- determined brows -->
+            <path d="M58 50 Q66 44 74 50" stroke="#1A1A2E" stroke-width="3" fill="none" stroke-linecap="round"/>
+            <path d="M86 50 Q94 44 102 50" stroke="#1A1A2E" stroke-width="3" fill="none" stroke-linecap="round"/>
+            <!-- wide eyes -->
+            <circle cx="66" cy="63" r="7" fill="#fff"/><circle cx="67" cy="64" r="4" fill="#1A1A2E"/>
+            <circle cx="94" cy="63" r="7" fill="#fff"/><circle cx="95" cy="64" r="4" fill="#1A1A2E"/>
+            <!-- big smile -->
+            <path d="M64 84 Q80 98 96 84" stroke="#1A1A2E" stroke-width="3" fill="none" stroke-linecap="round"/>
+            <!-- mustache -->
+            <path d="M64 78 Q72 74 80 78 Q88 74 96 78" stroke="#1A1A2E" stroke-width="3" fill="none" stroke-linecap="round"/>
+            <!-- raised fist -->
+            <line x1="114" y1="115" x2="138" y2="92" stroke="#D4956B" stroke-width="8" stroke-linecap="round"/>
+            <text x="132" y="90" font-size="22">✊</text>
+            <!-- sparkles -->
+            <text x="18" y="38" font-size="16">✨</text>
+            <text x="126" y="34" font-size="14">✨</text>
+            <text x="20" y="96" font-size="12">⭐</text>
+          </svg>
+          <div class="bubble">"I said NAHI! No more! I chose LIFE. I chose STYLE. And I saved enough to buy a PS5! 💪"</div>
+          <div class="panel-title">The Decision</div>
+          <div class="panel-sub">One choice changes everything</div>
+        </div>
+
+        <!-- Panel 4: Nandu pointing at you -->
+        <div class="story-panel" data-panel="3">
+          <svg class="nandu-svg" viewBox="0 0 160 180">
+            <rect x="46" y="108" width="68" height="55" rx="12" fill="#2D3561"/>
+            <circle cx="80" cy="72" r="42" fill="#D4956B"/>
+            <path d="M38 56 Q38 26 80 26 Q122 26 122 56" fill="#1A1A2E"/>
+            <!-- one eyebrow up (wink) -->
+            <path d="M58 50 Q66 48 74 52" stroke="#1A1A2E" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+            <path d="M86 48 Q94 44 102 48" stroke="#1A1A2E" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+            <!-- wink + open eye -->
+            <path d="M60 64 Q66 60 72 64" stroke="#1A1A2E" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+            <circle cx="94" cy="63" r="6" fill="#fff"/><circle cx="95" cy="64" r="3.5" fill="#1A1A2E"/>
+            <!-- confident smile -->
+            <path d="M66 84 Q80 96 94 84" stroke="#1A1A2E" stroke-width="3" fill="none" stroke-linecap="round"/>
+            <!-- mustache -->
+            <path d="M64 78 Q72 74 80 78 Q88 74 96 78" stroke="#1A1A2E" stroke-width="3" fill="none" stroke-linecap="round"/>
+            <!-- pointing arm -->
+            <line x1="114" y1="120" x2="148" y2="108" stroke="#D4956B" stroke-width="8" stroke-linecap="round"/>
+            <text x="145" y="107" font-size="22">👉</text>
+            <!-- fire -->
+            <text x="18" y="34" font-size="18">🔥</text>
+            <text x="126" y="30" font-size="15">🔥</text>
+          </svg>
+          <div class="bubble">"Now it's YOUR turn, yaar! Let's kick this filthy habit together. Nandu is with you — ALL the way! 🔥"</div>
+          <div class="panel-title">Your Turn, Legend!</div>
+          <div class="panel-sub">Let's make history</div>
+        </div>
+
+      </div><!-- /story-wrap -->
+
+      <div class="story-dots" id="storyDots">
+        <div class="dot on"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div>
+      </div>
+      <div class="intro-cta">
+        <button class="btn btn-primary btn-full btn-lg" id="introBtn" onclick="advanceIntro()">Next →</button>
+      </div>
+
     </div>
-    <div class="mobile-menu" id="mobileMenu">
-      <a href="#services" class="mobile-link">Services</a>
-      <a href="#portfolio" class="mobile-link">Portfolio</a>
-      <a href="#process" class="mobile-link">Process</a>
-      <a href="#about" class="mobile-link">About</a>
-      <a href="#contact" class="mobile-link btn-mobile">Get a Quote</a>
+  </div><!-- /s-intro -->
+
+  <!-- ══════════════════════════════════════════════
+       ONBOARDING
+  ══════════════════════════════════════════════ -->
+  <div id="s-onboard" class="screen no-nav">
+
+    <!-- Step 1: Name -->
+    <div class="ob-step active" data-step="1">
+      <div class="ob-prog"><span class="active"></span><span></span><span></span><span></span></div>
+      <div class="ob-icon">👋</div>
+      <div class="ob-title">What should Nandu call you?</div>
+      <div class="ob-sub">Don't be shy. Even "Boss" works fine.</div>
+      <label class="label">Your name</label>
+      <input class="inp" id="inp-name" type="text" placeholder="Enter your name" autocomplete="off"/>
+      <div class="ob-foot">
+        <button class="btn btn-primary btn-full" onclick="obNext(1)">Continue →</button>
+      </div>
     </div>
+
+    <!-- Step 2: Quit date -->
+    <div class="ob-step" data-step="2">
+      <div class="ob-prog"><span class="done"></span><span class="active"></span><span></span><span></span></div>
+      <div class="ob-icon">📅</div>
+      <div class="ob-title">When did you quit?</div>
+      <div class="ob-sub">Pick today if you're starting right now. No pressure.</div>
+      <label class="label">Your quit date &amp; time</label>
+      <input class="inp" id="inp-date" type="datetime-local"/>
+      <div class="ob-foot">
+        <button class="btn btn-ghost btn-full btn-sm" onclick="obBack(2)">← Back</button>
+        <button class="btn btn-primary btn-full" onclick="obNext(2)">Continue →</button>
+      </div>
+    </div>
+
+    <!-- Step 3: Habits -->
+    <div class="ob-step" data-step="3">
+      <div class="ob-prog"><span class="done"></span><span class="done"></span><span class="active"></span><span></span></div>
+      <div class="ob-icon">🚬</div>
+      <div class="ob-title">Your old smoking habits</div>
+      <div class="ob-sub">Be honest — Nandu can handle the truth!</div>
+      <div class="inp-row">
+        <div>
+          <label class="label">Cigarettes / day</label>
+          <input class="inp" id="inp-cigs" type="number" placeholder="e.g. 10" min="1" max="100"/>
+        </div>
+        <div>
+          <label class="label">Cost per pack (₹)</label>
+          <input class="inp" id="inp-cost" type="number" placeholder="e.g. 250" min="1"/>
+        </div>
+      </div>
+      <label class="label">Cigarettes per pack</label>
+      <input class="inp" id="inp-perpack" type="number" placeholder="20" value="20" min="1" max="50"/>
+      <div class="ob-foot">
+        <button class="btn btn-ghost btn-full btn-sm" onclick="obBack(3)">← Back</button>
+        <button class="btn btn-primary btn-full" onclick="obNext(3)">Continue →</button>
+      </div>
+    </div>
+
+    <!-- Step 4: Goal -->
+    <div class="ob-step" data-step="4">
+      <div class="ob-prog"><span class="done"></span><span class="done"></span><span class="done"></span><span class="active"></span></div>
+      <div class="ob-icon">🎯</div>
+      <div class="ob-title">What's your dream reward?</div>
+      <div class="ob-sub">You'll buy this with money saved from not smoking. Pick big!</div>
+      <div class="goal-grid" id="goalGrid"></div>
+      <div id="customGoalWrap" style="display:none">
+        <label class="label">Goal name</label>
+        <input class="inp" id="inp-gname" type="text" placeholder="e.g. New Guitar"/>
+        <label class="label">Target amount (₹)</label>
+        <input class="inp" id="inp-gamount" type="number" placeholder="e.g. 15000"/>
+      </div>
+      <div class="ob-foot">
+        <button class="btn btn-ghost btn-full btn-sm" onclick="obBack(4)">← Back</button>
+        <button class="btn btn-primary btn-full btn-lg" onclick="obFinish()">🚀 Start AshKicking!</button>
+      </div>
+    </div>
+
+  </div><!-- /s-onboard -->
+
+  <!-- ══════════════════════════════════════════════
+       HOME
+  ══════════════════════════════════════════════ -->
+  <div id="s-home" class="screen">
+    <div class="s-header">
+      <div>
+        <div class="caps muted" id="homeGreet">Good morning</div>
+        <h2 id="homeName">Champion</h2>
+      </div>
+      <span class="tag tag-purple" id="homeLevel">Lv 1</span>
+    </div>
+    <div class="home-body">
+
+      <!-- Quit timer hero -->
+      <div class="hero-card">
+        <div class="hero-lbl">⏱ Smoke-Free For</div>
+        <div class="timer-row">
+          <span class="t-val" id="tDays">0</span><span class="t-unit">d</span>
+          <span class="t-val" id="tHrs">0</span><span class="t-unit">h</span>
+          <span class="t-val" id="tMins">0</span><span class="t-unit">m</span>
+          <span class="t-val" id="tSecs">0</span><span class="t-unit">s</span>
+        </div>
+        <div class="hero-sub" id="heroSub">Every second is a win. Keep going.</div>
+        <div class="streak-pill">🔥 <span id="streakVal">0</span>&nbsp;day streak</div>
+      </div>
+
+      <!-- Stats pair -->
+      <div class="stat-pair">
+        <div class="stat-tile">
+          <div class="st-lbl">🚭 Not Smoked</div>
+          <div class="st-val accent" id="cigsStat">0</div>
+          <div class="st-sub" id="cigsLife">+0 min of life</div>
+        </div>
+        <div class="stat-tile">
+          <div class="st-lbl">💰 Money Saved</div>
+          <div class="st-val gold-c" id="moneyStat">₹0</div>
+          <div class="st-sub" id="moneyDaily">₹0 / day</div>
+        </div>
+      </div>
+
+      <!-- Goal progress -->
+      <div class="goal-prog-card">
+        <div class="gpc-top">
+          <div style="display:flex;align-items:center;gap:10px">
+            <span class="gpc-emoji" id="homeGoalEmoji">📱</span>
+            <span style="font-weight:700;font-size:.95rem" id="homeGoalName">Goal</span>
+          </div>
+          <span class="gpc-pct" id="homeGoalPct">0%</span>
+        </div>
+        <div class="pbar"><div class="pbar-fill gold" id="homeGoalBar" style="width:0%"></div></div>
+        <div class="st-sub" style="margin-top:8px" id="homeGoalSub">₹0 saved towards goal</div>
+      </div>
+
+      <!-- Nandu message -->
+      <div class="nandu-widget">
+        <svg class="nandu-av" viewBox="0 0 52 60">
+          <rect x="12" y="38" width="28" height="20" rx="5" fill="#2D3561"/>
+          <circle cx="26" cy="24" r="17" fill="#D4956B"/>
+          <path d="M9 18 Q9 6 26 6 Q43 6 43 18" fill="#1A1A2E"/>
+          <circle cx="20" cy="22" r="2.8" fill="#fff"/><circle cx="20.5" cy="22.5" r="1.6" fill="#1A1A2E"/>
+          <circle cx="32" cy="22" r="2.8" fill="#fff"/><circle cx="32.5" cy="22.5" r="1.6" fill="#1A1A2E"/>
+          <path d="M19 30 Q24 26 26 28 Q28 26 33 30" stroke="#1A1A2E" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+          <path d="M20 33 Q26 38 32 33" stroke="#1A1A2E" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+        </svg>
+        <div class="nandu-txt">
+          <div class="nn">Nandu says</div>
+          <p id="nanduMsg">Loading...</p>
+        </div>
+      </div>
+
+      <!-- Panic button -->
+      <button class="panic" onclick="openCraving()">🆘 Having a Craving? Tap Here!</button>
+
+      <!-- Health snapshot -->
+      <div class="card">
+        <div class="section-hdr" style="margin-bottom:12px">
+          <h3>🩺 Body Recovery</h3>
+          <span class="tag tag-green" id="healthNextTag">In progress</span>
+        </div>
+        <div id="healthSnap"></div>
+      </div>
+
+    </div>
+  </div><!-- /s-home -->
+
+  <!-- ══════════════════════════════════════════════
+       GOALS
+  ══════════════════════════════════════════════ -->
+  <div id="s-goals" class="screen">
+    <div class="s-header"><h2>🎯 Your Goal</h2></div>
+    <div class="goals-body">
+
+      <div class="goal-visual">
+        <span class="gv-emoji" id="goalEmoji">📱</span>
+        <div class="gv-amount" id="goalTarget">₹0</div>
+        <div class="gv-saved" id="goalSaved">₹0 saved so far</div>
+        <div class="gv-pbar">
+          <div class="pbar" style="height:10px"><div class="pbar-fill gold" id="goalBar" style="width:0%"></div></div>
+        </div>
+      </div>
+
+      <div class="goal-3col">
+        <div class="g3-tile">
+          <div class="g3-val gold-c" id="goalPct">0%</div>
+          <div class="g3-lbl">Complete</div>
+        </div>
+        <div class="g3-tile">
+          <div class="g3-val accent" id="goalRemain">₹0</div>
+          <div class="g3-lbl">Remaining</div>
+        </div>
+        <div class="g3-tile">
+          <div class="g3-val" id="goalETA">—</div>
+          <div class="g3-lbl">Days Away</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3 style="margin-bottom:14px">💡 Savings Breakdown</h3>
+        <div style="display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-bottom:1px solid var(--border)">
+          <span class="muted">Per day</span><span class="gold-c" style="font-weight:700" id="savDay">₹0</span>
+        </div>
+        <div style="display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-bottom:1px solid var(--border)">
+          <span class="muted">Per week</span><span class="gold-c" style="font-weight:700" id="savWeek">₹0</span>
+        </div>
+        <div style="display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-bottom:1px solid var(--border)">
+          <span class="muted">Per month</span><span class="gold-c" style="font-weight:700" id="savMonth">₹0</span>
+        </div>
+        <div style="display:flex;justify-content:space-between;align-items:center;padding:10px 0">
+          <span class="muted">Per year</span><span class="gold-c" style="font-weight:700" id="savYear">₹0</span>
+        </div>
+      </div>
+
+      <button class="btn btn-secondary btn-full" onclick="openChangeGoal()">✏️ Change My Goal</button>
+
+    </div>
+  </div><!-- /s-goals -->
+
+  <!-- ══════════════════════════════════════════════
+       HEALTH
+  ══════════════════════════════════════════════ -->
+  <div id="s-health" class="screen">
+    <div class="s-header"><h2>🫁 Health Recovery</h2></div>
+    <div class="health-body">
+
+      <div class="life-card">
+        <div class="caps muted" style="margin-bottom:8px">Life Minutes Gained</div>
+        <div class="life-num" id="lifeGained">0 min</div>
+        <div class="life-lbl">Every cigarette avoided = 11 minutes of your life back</div>
+        <div class="lung-bar-wrap">
+          <div class="lung-labels"><span>Smoker</span><span>Non-Smoker</span></div>
+          <div class="pbar" style="height:12px"><div class="pbar-fill green" id="lungBar" style="width:0%"></div></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3 style="margin-bottom:4px">Body Recovery Timeline</h3>
+        <p class="muted" style="font-size:.82rem;margin-bottom:16px">Milestones unlocked as time passes</p>
+        <div class="timeline" id="timeline"></div>
+      </div>
+
+    </div>
+  </div><!-- /s-health -->
+
+  <!-- ══════════════════════════════════════════════
+       ACHIEVEMENTS
+  ══════════════════════════════════════════════ -->
+  <div id="s-ach" class="screen">
+    <div class="s-header"><h2>🏅 Achievements</h2></div>
+    <div class="ach-body">
+
+      <div class="level-card">
+        <div class="lc-row">
+          <div class="lc-num" id="achLevel">1</div>
+          <div>
+            <div class="lc-name" id="achLevelName">New Quitter</div>
+            <div class="lc-xp" id="achXP">0 / 300 XP</div>
+          </div>
+        </div>
+        <div class="pbar" style="margin-top:14px"><div class="pbar-fill purple" id="xpBar" style="width:0%"></div></div>
+      </div>
+
+      <div class="section-hdr">
+        <h3>Badges</h3>
+        <span class="tag tag-gold" id="achCount">0 / 0</span>
+      </div>
+      <div class="ach-grid" id="achGrid"></div>
+
+    </div>
+  </div><!-- /s-ach -->
+
+  <!-- ══════════════════════════════════════════════
+       PROFILE
+  ══════════════════════════════════════════════ -->
+  <div id="s-profile" class="screen">
+    <div class="s-header"><h2>👤 Profile</h2></div>
+    <div class="prof-body">
+
+      <div class="prof-hero">
+        <div class="prof-av">🧔</div>
+        <div class="prof-name" id="profName">—</div>
+        <div class="prof-since" id="profSince">Quit since —</div>
+      </div>
+
+      <div class="stat-pair">
+        <div class="stat-tile" style="text-align:center">
+          <div class="st-lbl">Total XP</div>
+          <div class="st-val" style="color:var(--purple)" id="profXP">0</div>
+        </div>
+        <div class="stat-tile" style="text-align:center">
+          <div class="st-lbl">Cravings Beat</div>
+          <div class="st-val coral-c" id="profCravings">0</div>
+        </div>
+      </div>
+
+      <div class="setting-row" onclick="shareProgress()">
+        <div class="sr-left"><span class="sr-icon">📤</span><span class="sr-label">Share My Progress</span></div>
+        <span class="sr-arrow">→</span>
+      </div>
+      <div class="setting-row" onclick="if(confirm('Reset all data? This cannot be undone.')) resetApp()">
+        <div class="sr-left"><span class="sr-icon">🔄</span><span class="sr-label">Reset App Data</span></div>
+        <span class="sr-arrow">→</span>
+      </div>
+
+      <div class="card" style="text-align:center">
+        <p style="font-size:.82rem;color:var(--text2)">Made with ❤️ for every quitter out there</p>
+        <p style="font-size:.72rem;color:var(--text3);margin-top:4px">AshKicker v1.0 — Powered by Nandu's belief in you</p>
+      </div>
+
+    </div>
+  </div><!-- /s-profile -->
+
+  <!-- ══════════════════════════════════════════════
+       BOTTOM NAV
+  ══════════════════════════════════════════════ -->
+  <nav id="nav">
+    <button class="nav-btn active" data-tab="s-home"    onclick="goTab('s-home')">
+      <span class="ni">🏠</span><span class="nl">Home</span>
+    </button>
+    <button class="nav-btn" data-tab="s-goals"   onclick="goTab('s-goals')">
+      <span class="ni">🎯</span><span class="nl">Goals</span>
+    </button>
+    <button class="nav-btn" data-tab="s-health"  onclick="goTab('s-health')">
+      <span class="ni">🫁</span><span class="nl">Health</span>
+    </button>
+    <button class="nav-btn" data-tab="s-ach"     onclick="goTab('s-ach')">
+      <span class="ni">🏅</span><span class="nl">Badges</span>
+    </button>
+    <button class="nav-btn" data-tab="s-profile" onclick="goTab('s-profile')">
+      <span class="ni">👤</span><span class="nl">Profile</span>
+    </button>
   </nav>
 
-  <!-- HERO -->
-  <section id="hero">
-    <div class="hero-bg">
-      <div class="hero-overlay"></div>
-    </div>
-    <div class="hero-content">
-      <p class="hero-eyebrow">Award-Winning Interior Design Studio</p>
-      <h1 class="hero-title">We Don't Just<br /><em>Design Spaces.</em><br />We Craft Experiences.</h1>
-      <p class="hero-sub">From a cozy family home to a thriving restaurant or a dynamic corporate office — our team delivers stunning, functional spaces end to end.</p>
-      <div class="hero-cta">
-        <a href="#contact" class="btn-primary">Start Your Project</a>
-        <a href="#portfolio" class="btn-ghost">View Our Work</a>
+  <!-- ══════════════════════════════════════════════
+       CRAVING MODAL
+  ══════════════════════════════════════════════ -->
+  <div class="overlay" id="cravingModal">
+    <div class="sheet">
+      <div class="handle"></div>
+      <h2 style="text-align:center;margin-bottom:4px">🆘 Craving Mode</h2>
+      <p class="muted" style="text-align:center;font-size:.88rem;margin-bottom:0">Average craving lasts just 3–5 minutes. You can do this.</p>
+      <div class="craving-timer" id="cravTimer">5:00</div>
+      <div class="breathe-box">
+        <div class="breathe-title">Guided Breathing — 4-7-8 Technique</div>
+        <div class="breathe-guide" id="breatheText">Breathe In...</div>
+        <div class="breathe-sub" id="breatheSub">Inhale for 4 seconds</div>
       </div>
-      <div class="hero-stats">
-        <div class="stat"><span class="stat-num">150+</span><span class="stat-label">Projects Completed</span></div>
-        <div class="stat-divider"></div>
-        <div class="stat"><span class="stat-num">8+</span><span class="stat-label">Years of Excellence</span></div>
-        <div class="stat-divider"></div>
-        <div class="stat"><span class="stat-num">100%</span><span class="stat-label">Client Satisfaction</span></div>
-      </div>
-    </div>
-    <div class="scroll-hint">
-      <span>Scroll to explore</span>
-      <div class="scroll-line"></div>
-    </div>
-  </section>
-
-  <!-- MARQUEE -->
-  <div class="marquee-strip">
-    <div class="marquee-track">
-      <span>Residential Design</span><span class="dot">◆</span>
-      <span>Corporate Offices</span><span class="dot">◆</span>
-      <span>Restaurants & Cafés</span><span class="dot">◆</span>
-      <span>Space Planning</span><span class="dot">◆</span>
-      <span>Furniture Sourcing</span><span class="dot">◆</span>
-      <span>Turnkey Execution</span><span class="dot">◆</span>
-      <span>Residential Design</span><span class="dot">◆</span>
-      <span>Corporate Offices</span><span class="dot">◆</span>
-      <span>Restaurants & Cafés</span><span class="dot">◆</span>
-      <span>Space Planning</span><span class="dot">◆</span>
-      <span>Furniture Sourcing</span><span class="dot">◆</span>
-      <span>Turnkey Execution</span><span class="dot">◆</span>
+      <p style="text-align:center;font-size:.9rem;color:var(--text2);margin-bottom:18px" id="cravNandu">— Nandu</p>
+      <button class="btn btn-primary btn-full" onclick="closeCraving(true)">💪 I Beat the Craving!</button>
+      <button class="btn btn-ghost btn-full btn-sm" style="margin-top:8px" onclick="closeCraving(false)">Close</button>
     </div>
   </div>
 
-  <!-- SERVICES -->
-  <section id="services">
-    <div class="container">
-      <div class="section-header">
-        <p class="section-eyebrow">What We Do</p>
-        <h2 class="section-title">End-to-End Design for Every Space</h2>
-        <p class="section-sub">Whether you're building from scratch or reimagining an existing space, we handle everything — concept to completion.</p>
+  <!-- ══════════════════════════════════════════════
+       ACHIEVEMENT UNLOCK MODAL
+  ══════════════════════════════════════════════ -->
+  <div class="overlay" id="achModal">
+    <div class="sheet">
+      <div class="handle"></div>
+      <div class="ach-unlock">
+        <span class="au-icon" id="auIcon">🏆</span>
+        <div class="au-title" id="auTitle">Achievement Unlocked!</div>
+        <div class="au-desc muted" id="auDesc" style="margin:8px 0 6px"></div>
+        <div class="au-xp" id="auXP">+100 XP</div>
       </div>
-      <div class="services-grid">
-
-        <div class="service-card" data-delay="0">
-          <div class="service-icon">
-            <svg viewBox="0 0 48 48" fill="none"><path d="M6 38V16l18-8 18 8v22H6z" stroke="currentColor" stroke-width="1.5"/><rect x="18" y="26" width="12" height="12" stroke="currentColor" stroke-width="1.5"/><path d="M6 16h36" stroke="currentColor" stroke-width="1.5"/></svg>
-          </div>
-          <h3>Residential Design</h3>
-          <p>Transform your home into a sanctuary. We design living rooms, kitchens, bedrooms, and entire homes that reflect your personality and lifestyle.</p>
-          <ul class="service-tags">
-            <li>Apartments & Villas</li>
-            <li>Renovation & New Build</li>
-            <li>Vastu-friendly Options</li>
-          </ul>
-          <a href="#contact" class="service-link">Enquire Now →</a>
-        </div>
-
-        <div class="service-card featured" data-delay="100">
-          <div class="featured-badge">Most Popular</div>
-          <div class="service-icon">
-            <svg viewBox="0 0 48 48" fill="none"><rect x="4" y="10" width="40" height="28" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M4 18h40M16 38V18M32 38V18" stroke="currentColor" stroke-width="1.5"/></svg>
-          </div>
-          <h3>Corporate Spaces</h3>
-          <p>Design workspaces that inspire productivity and impress clients. From startups to enterprise offices, we create environments your team will love.</p>
-          <ul class="service-tags">
-            <li>Open-plan & Cabins</li>
-            <li>Reception & Lobbies</li>
-            <li>Conference Rooms</li>
-          </ul>
-          <a href="#contact" class="service-link">Enquire Now →</a>
-        </div>
-
-        <div class="service-card" data-delay="200">
-          <div class="service-icon">
-            <svg viewBox="0 0 48 48" fill="none"><path d="M8 38V20c0-1.1.9-2 2-2h28a2 2 0 0 1 2 2v18" stroke="currentColor" stroke-width="1.5"/><path d="M4 38h40M16 18v-6a8 8 0 0 1 16 0v6" stroke="currentColor" stroke-width="1.5"/><circle cx="24" cy="28" r="4" stroke="currentColor" stroke-width="1.5"/></svg>
-          </div>
-          <h3>Restaurants & Cafés</h3>
-          <p>Create dining spaces that keep customers coming back. We balance ambiance, functionality, and brand identity to craft memorable dining experiences.</p>
-          <ul class="service-tags">
-            <li>Theme & Concept Design</li>
-            <li>Kitchen Planning</li>
-            <li>Seating & Lighting</li>
-          </ul>
-          <a href="#contact" class="service-link">Enquire Now →</a>
-        </div>
-
-        <div class="service-card" data-delay="300">
-          <div class="service-icon">
-            <svg viewBox="0 0 48 48" fill="none"><path d="M24 4L4 20h4v24h12V32h8v12h12V20h4L24 4z" stroke="currentColor" stroke-width="1.5"/></svg>
-          </div>
-          <h3>Space Planning</h3>
-          <p>Maximize every square foot. Our space planning service ensures optimal flow, functionality, and aesthetic appeal before any work begins.</p>
-          <ul class="service-tags">
-            <li>2D & 3D Floor Plans</li>
-            <li>Vastu Consultation</li>
-            <li>Traffic Flow Analysis</li>
-          </ul>
-          <a href="#contact" class="service-link">Enquire Now →</a>
-        </div>
-
-        <div class="service-card" data-delay="400">
-          <div class="service-icon">
-            <svg viewBox="0 0 48 48" fill="none"><path d="M12 36h24M12 28h24M20 36V16M28 36V16M16 20h16M16 28h16" stroke="currentColor" stroke-width="1.5"/><rect x="8" y="10" width="32" height="30" rx="2" stroke="currentColor" stroke-width="1.5"/></svg>
-          </div>
-          <h3>Furniture & Décor Sourcing</h3>
-          <p>Access our curated network of premium furniture makers, artisans, and vendors. We source pieces that fit your style and budget perfectly.</p>
-          <ul class="service-tags">
-            <li>Custom Furniture</li>
-            <li>Art & Accessories</li>
-            <li>Budget Management</li>
-          </ul>
-          <a href="#contact" class="service-link">Enquire Now →</a>
-        </div>
-
-        <div class="service-card" data-delay="500">
-          <div class="service-icon">
-            <svg viewBox="0 0 48 48" fill="none"><path d="M10 38V14M38 38V14M6 14h36M6 38h36" stroke="currentColor" stroke-width="1.5"/><path d="M18 14V10a6 6 0 0 1 12 0v4" stroke="currentColor" stroke-width="1.5"/><path d="M24 22v10M19 27h10" stroke="currentColor" stroke-width="1.5"/></svg>
-          </div>
-          <h3>Turnkey Project Management</h3>
-          <p>Hand over the keys and let us handle everything. We manage vendors, timelines, quality control, and delivery — stress-free from day one.</p>
-          <ul class="service-tags">
-            <li>Vendor Coordination</li>
-            <li>On-site Supervision</li>
-            <li>Handover & Aftercare</li>
-          </ul>
-          <a href="#contact" class="service-link">Enquire Now →</a>
-        </div>
-
-      </div>
+      <button class="btn btn-primary btn-full" style="margin-top:20px" onclick="closeAchModal()">Awesome! 🎉</button>
     </div>
-  </section>
+  </div>
 
-  <!-- PORTFOLIO -->
-  <section id="portfolio">
-    <div class="container">
-      <div class="section-header">
-        <p class="section-eyebrow">Our Work</p>
-        <h2 class="section-title">Spaces That Tell a Story</h2>
-        <p class="section-sub">Every project is a unique canvas. Here's a glimpse into some of our favourite transformations.</p>
+  <!-- ══════════════════════════════════════════════
+       CHANGE GOAL MODAL
+  ══════════════════════════════════════════════ -->
+  <div class="overlay" id="goalModal">
+    <div class="sheet">
+      <div class="handle"></div>
+      <h2 style="margin-bottom:16px">Change Your Goal</h2>
+      <div class="goal-grid" id="goalGrid2"></div>
+      <div id="customGoalWrap2" style="display:none">
+        <label class="label">Goal name</label>
+        <input class="inp" id="inp-gname2" type="text" placeholder="e.g. Dream Trip"/>
+        <label class="label">Target amount (₹)</label>
+        <input class="inp" id="inp-gamount2" type="number" placeholder="e.g. 25000"/>
       </div>
-
-      <div class="portfolio-filter">
-        <button class="filter-btn active" data-filter="all">All</button>
-        <button class="filter-btn" data-filter="residential">Residential</button>
-        <button class="filter-btn" data-filter="corporate">Corporate</button>
-        <button class="filter-btn" data-filter="restaurant">Restaurant</button>
-      </div>
-
-      <div class="portfolio-grid">
-
-        <div class="portfolio-item" data-category="residential">
-          <div class="portfolio-img" style="background: linear-gradient(135deg, #c9a96e 0%, #8b6914 50%, #3d2b00 100%);">
-            <div class="portfolio-overlay">
-              <div class="portfolio-info">
-                <span class="portfolio-cat">Residential</span>
-                <h4>The Mehta Residence</h4>
-                <p>4BHK Modern Luxury · Mumbai</p>
-              </div>
-            </div>
-            <div class="portfolio-visual">
-              <div class="room-sketch room-living"></div>
-            </div>
-          </div>
-        </div>
-
-        <div class="portfolio-item large" data-category="corporate">
-          <div class="portfolio-img" style="background: linear-gradient(135deg, #2c3e50 0%, #3498db 60%, #1a252f 100%);">
-            <div class="portfolio-overlay">
-              <div class="portfolio-info">
-                <span class="portfolio-cat">Corporate</span>
-                <h4>TechCorp HQ</h4>
-                <p>12,000 sq ft Office · Bangalore</p>
-              </div>
-            </div>
-            <div class="portfolio-visual">
-              <div class="room-sketch room-office"></div>
-            </div>
-          </div>
-        </div>
-
-        <div class="portfolio-item" data-category="restaurant">
-          <div class="portfolio-img" style="background: linear-gradient(135deg, #8b1a1a 0%, #c0392b 50%, #4a0000 100%);">
-            <div class="portfolio-overlay">
-              <div class="portfolio-info">
-                <span class="portfolio-cat">Restaurant</span>
-                <h4>Saffron & Smoke</h4>
-                <p>Fine Dining · Delhi</p>
-              </div>
-            </div>
-            <div class="portfolio-visual">
-              <div class="room-sketch room-restaurant"></div>
-            </div>
-          </div>
-        </div>
-
-        <div class="portfolio-item tall" data-category="residential">
-          <div class="portfolio-img" style="background: linear-gradient(135deg, #2d5a27 0%, #4caf50 50%, #1a3a17 100%);">
-            <div class="portfolio-overlay">
-              <div class="portfolio-info">
-                <span class="portfolio-cat">Residential</span>
-                <h4>The Kapoor Villa</h4>
-                <p>Biophilic Design · Pune</p>
-              </div>
-            </div>
-            <div class="portfolio-visual">
-              <div class="room-sketch room-bedroom"></div>
-            </div>
-          </div>
-        </div>
-
-        <div class="portfolio-item" data-category="restaurant">
-          <div class="portfolio-img" style="background: linear-gradient(135deg, #4a3728 0%, #8d6e52 50%, #2a1f17 100%);">
-            <div class="portfolio-overlay">
-              <div class="portfolio-info">
-                <span class="portfolio-cat">Café</span>
-                <h4>The Brewed Leaf</h4>
-                <p>Artisan Café · Hyderabad</p>
-              </div>
-            </div>
-            <div class="portfolio-visual">
-              <div class="room-sketch room-cafe"></div>
-            </div>
-          </div>
-        </div>
-
-        <div class="portfolio-item" data-category="corporate">
-          <div class="portfolio-img" style="background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);">
-            <div class="portfolio-overlay">
-              <div class="portfolio-info">
-                <span class="portfolio-cat">Corporate</span>
-                <h4>Innovate Cowork</h4>
-                <p>Co-working Space · Chennai</p>
-              </div>
-            </div>
-            <div class="portfolio-visual">
-              <div class="room-sketch room-cowork"></div>
-            </div>
-          </div>
-        </div>
-
-      </div>
-
-      <div class="portfolio-cta">
-        <p>Ready to add your space to our portfolio?</p>
-        <a href="#contact" class="btn-primary">Let's Talk</a>
-      </div>
+      <button class="btn btn-primary btn-full" onclick="saveNewGoal()">Save Goal</button>
+      <button class="btn btn-ghost btn-full btn-sm" style="margin-top:8px" onclick="closeGoalModal()">Cancel</button>
     </div>
-  </section>
+  </div>
 
-  <!-- PROCESS -->
-  <section id="process">
-    <div class="container">
-      <div class="section-header light">
-        <p class="section-eyebrow">How We Work</p>
-        <h2 class="section-title">Our 5-Step Process</h2>
-        <p class="section-sub">A seamless journey from first conversation to final reveal.</p>
-      </div>
-      <div class="process-timeline">
-        <div class="process-step" data-step="01">
-          <div class="step-number">01</div>
-          <div class="step-content">
-            <h3>Discovery Call</h3>
-            <p>We start with a free consultation to understand your vision, requirements, lifestyle, and budget. No strings attached.</p>
-          </div>
-        </div>
-        <div class="process-step" data-step="02">
-          <div class="step-number">02</div>
-          <div class="step-content">
-            <h3>Concept & Mood Board</h3>
-            <p>Our designers craft a bespoke concept — complete with mood boards, colour palettes, and material swatches for your approval.</p>
-          </div>
-        </div>
-        <div class="process-step" data-step="03">
-          <div class="step-number">03</div>
-          <div class="step-content">
-            <h3>Detailed Design & 3D Renders</h3>
-            <p>Full floor plans, 3D visualisations, and detailed specs so you can walk through your space before a single nail is hammered.</p>
-          </div>
-        </div>
-        <div class="process-step" data-step="04">
-          <div class="step-number">04</div>
-          <div class="step-content">
-            <h3>Execution & Supervision</h3>
-            <p>Our project managers coordinate all vendors, contractors, and deliveries — keeping everything on time and on budget.</p>
-          </div>
-        </div>
-        <div class="process-step" data-step="05">
-          <div class="step-number">05</div>
-          <div class="step-content">
-            <h3>Handover & Styling</h3>
-            <p>The final reveal — dressed, styled, and ready for you to walk in and feel at home. We don't leave until it's perfect.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
+</div><!-- /app -->
 
-  <!-- TESTIMONIALS -->
-  <section id="testimonials">
-    <div class="container">
-      <div class="section-header">
-        <p class="section-eyebrow">Client Love</p>
-        <h2 class="section-title">What Our Clients Say</h2>
-      </div>
-      <div class="testimonials-grid">
-        <div class="testimonial-card">
-          <div class="stars">★★★★★</div>
-          <p class="testimonial-text">"AURA completely transformed our 3BHK apartment. The team was incredibly professional, finished ahead of schedule, and the result was beyond anything we'd imagined. Our home looks like it's straight out of a magazine."</p>
-          <div class="testimonial-author">
-            <div class="author-avatar" style="background: linear-gradient(135deg, #c9a96e, #8b6914);">PR</div>
-            <div>
-              <strong>Priya Rajan</strong>
-              <span>Homeowner, Mumbai</span>
-            </div>
-          </div>
-        </div>
-        <div class="testimonial-card featured-testimonial">
-          <div class="stars">★★★★★</div>
-          <p class="testimonial-text">"We hired AURA to design our new office across two floors. The space planning alone saved us 20% in furniture costs. Our employees are more productive and every client who visits is blown away. Worth every rupee."</p>
-          <div class="testimonial-author">
-            <div class="author-avatar" style="background: linear-gradient(135deg, #2c3e50, #3498db);">AK</div>
-            <div>
-              <strong>Arjun Khanna</strong>
-              <span>CEO, NexTech Solutions</span>
-            </div>
-          </div>
-        </div>
-        <div class="testimonial-card">
-          <div class="stars">★★★★★</div>
-          <p class="testimonial-text">"Opening a restaurant was my dream, but the design side was overwhelming. AURA turned my rough ideas into a stunning bistro concept that my customers absolutely love. Footfall went up 40% in the first month!"</p>
-          <div class="testimonial-author">
-            <div class="author-avatar" style="background: linear-gradient(135deg, #8b1a1a, #c0392b);">SM</div>
-            <div>
-              <strong>Sunita Mehrotra</strong>
-              <span>Owner, The Brewed Leaf</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ABOUT -->
-  <section id="about">
-    <div class="container about-container">
-      <div class="about-visual">
-        <div class="about-img-main">
-          <div class="about-img-pattern"></div>
-          <div class="about-badge-float">
-            <span class="badge-num">8+</span>
-            <span class="badge-txt">Years of<br/>Excellence</span>
-          </div>
-        </div>
-        <div class="about-img-accent"></div>
-      </div>
-      <div class="about-content">
-        <p class="section-eyebrow">About AURA Interiors</p>
-        <h2 class="section-title">Passionate Designers.<br/>Flawless Executors.</h2>
-        <p>We are a full-service interior design studio with a team of architects, interior designers, project managers, and execution specialists — all under one roof. We believe great design isn't a luxury. It's a necessity.</p>
-        <p>Founded on the principle that every space should tell a story, AURA Interiors has delivered over 150 projects across residential, corporate, and F&B sectors. We operate with full transparency, clear timelines, and an obsessive attention to detail.</p>
-        <div class="about-features">
-          <div class="about-feature">
-            <div class="feature-icon">✓</div>
-            <div>
-              <strong>In-house Execution Team</strong>
-              <p>No subcontracting surprises. Our own team handles the work.</p>
-            </div>
-          </div>
-          <div class="about-feature">
-            <div class="feature-icon">✓</div>
-            <div>
-              <strong>Fixed Price Contracts</strong>
-              <p>No hidden costs. You approve the budget before we start.</p>
-            </div>
-          </div>
-          <div class="about-feature">
-            <div class="feature-icon">✓</div>
-            <div>
-              <strong>Pan-India Operations</strong>
-              <p>We work across all major cities with local vendor networks.</p>
-            </div>
-          </div>
-        </div>
-        <a href="#contact" class="btn-primary">Work With Us</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- LEAD FORM / CONTACT -->
-  <section id="contact">
-    <div class="container">
-      <div class="contact-wrapper">
-        <div class="contact-info">
-          <p class="section-eyebrow">Let's Create Together</p>
-          <h2 class="contact-title">Ready to Transform Your Space?</h2>
-          <p class="contact-sub">Fill in the form and our design consultant will get back to you within 24 hours with a free initial consultation.</p>
-
-          <div class="contact-details">
-            <div class="contact-item">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.4 2 2 0 0 1 3.6 1.22h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.96a16 16 0 0 0 6 6l.95-.95a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21.5 16.92z"/></svg>
-              <span>+91 98765 43210</span>
-            </div>
-            <div class="contact-item">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-              <span>hello@aurainteriors.in</span>
-            </div>
-            <div class="contact-item">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-              <span>Mumbai · Delhi · Bangalore · Hyderabad</span>
-            </div>
-          </div>
-
-          <div class="social-links">
-            <a href="#" class="social-link" aria-label="Instagram">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
-            </a>
-            <a href="#" class="social-link" aria-label="Pinterest">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.24 2.65 7.86 6.39 9.29-.09-.78-.17-1.98.03-2.83.19-.77 1.26-5.33 1.26-5.33s-.32-.64-.32-1.59c0-1.49.86-2.6 1.93-2.6.91 0 1.35.68 1.35 1.5 0 .91-.58 2.28-.88 3.55-.25 1.06.53 1.92 1.57 1.92 1.88 0 3.14-2.42 3.14-5.28 0-2.18-1.47-3.8-3.9-3.8-2.85 0-4.63 2.13-4.63 4.5 0 .82.24 1.39.61 1.83.17.2.19.28.13.51-.06.22-.19.77-.25.98-.08.31-.32.42-.59.31-1.65-.68-2.41-2.5-2.41-4.56 0-3.39 2.86-7.46 8.52-7.46 4.57 0 7.57 3.3 7.57 6.85 0 4.69-2.6 8.2-6.41 8.2-1.28 0-2.49-.69-2.9-1.47l-.81 3.1c-.24.94-.9 2.12-1.35 2.84C10.68 21.95 11.33 22 12 22c5.52 0 10-4.48 10-10S17.52 2 12 2z"/></svg>
-            </a>
-            <a href="#" class="social-link" aria-label="Houzz">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 3L4 9v12h6v-7h4v7h6V9L12 3z"/></svg>
-            </a>
-          </div>
-        </div>
-
-        <div class="contact-form-wrapper">
-          <form class="lead-form" id="leadForm" novalidate>
-            <h3>Get Your Free Consultation</h3>
-            <div class="form-row">
-              <div class="form-group">
-                <label for="name">Full Name *</label>
-                <input type="text" id="name" name="name" placeholder="Rahul Sharma" required />
-                <span class="field-error"></span>
-              </div>
-              <div class="form-group">
-                <label for="phone">Phone Number *</label>
-                <input type="tel" id="phone" name="phone" placeholder="+91 98765 43210" required />
-                <span class="field-error"></span>
-              </div>
-            </div>
-            <div class="form-group">
-              <label for="email">Email Address *</label>
-              <input type="email" id="email" name="email" placeholder="rahul@example.com" required />
-              <span class="field-error"></span>
-            </div>
-            <div class="form-row">
-              <div class="form-group">
-                <label for="project-type">Project Type *</label>
-                <select id="project-type" name="projectType" required>
-                  <option value="">Select a type</option>
-                  <option value="residential">Residential / Home</option>
-                  <option value="corporate">Corporate / Office</option>
-                  <option value="restaurant">Restaurant / Café</option>
-                  <option value="retail">Retail / Showroom</option>
-                  <option value="other">Other</option>
-                </select>
-                <span class="field-error"></span>
-              </div>
-              <div class="form-group">
-                <label for="budget">Approximate Budget</label>
-                <select id="budget" name="budget">
-                  <option value="">Select budget range</option>
-                  <option value="under5">Under ₹5 Lakhs</option>
-                  <option value="5to15">₹5 – ₹15 Lakhs</option>
-                  <option value="15to30">₹15 – ₹30 Lakhs</option>
-                  <option value="30to75">₹30 – ₹75 Lakhs</option>
-                  <option value="above75">Above ₹75 Lakhs</option>
-                </select>
-              </div>
-            </div>
-            <div class="form-group">
-              <label for="city">City / Location *</label>
-              <input type="text" id="city" name="city" placeholder="Mumbai, Delhi, Bangalore..." required />
-              <span class="field-error"></span>
-            </div>
-            <div class="form-group">
-              <label for="message">Tell Us About Your Project</label>
-              <textarea id="message" name="message" rows="4" placeholder="Describe your space, style preferences, timeline, and anything else that matters to you..."></textarea>
-            </div>
-            <button type="submit" class="btn-submit">
-              <span class="btn-text">Send My Enquiry</span>
-              <span class="btn-loading" style="display:none;">Sending...</span>
-            </button>
-            <p class="form-note">No spam, ever. We'll only use your info to contact you about your project.</p>
-          </form>
-          <div class="form-success" id="formSuccess" style="display:none;">
-            <div class="success-icon">✓</div>
-            <h3>You're on our radar!</h3>
-            <p>Thank you for reaching out. Our design consultant will call you within 24 hours to discuss your project.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- FOOTER -->
-  <footer>
-    <div class="container footer-inner">
-      <div class="footer-brand">
-        <a href="#" class="logo">AURA<span>Interiors</span></a>
-        <p>Crafting spaces that inspire, function beautifully, and stand the test of time.</p>
-      </div>
-      <div class="footer-links">
-        <div class="footer-col">
-          <h4>Services</h4>
-          <a href="#services">Residential Design</a>
-          <a href="#services">Corporate Spaces</a>
-          <a href="#services">Restaurants & Cafés</a>
-          <a href="#services">Space Planning</a>
-          <a href="#services">Turnkey Projects</a>
-        </div>
-        <div class="footer-col">
-          <h4>Company</h4>
-          <a href="#about">About Us</a>
-          <a href="#portfolio">Portfolio</a>
-          <a href="#process">Our Process</a>
-          <a href="#testimonials">Testimonials</a>
-          <a href="#contact">Contact</a>
-        </div>
-        <div class="footer-col">
-          <h4>Cities We Serve</h4>
-          <a href="#contact">Mumbai</a>
-          <a href="#contact">Delhi & NCR</a>
-          <a href="#contact">Bangalore</a>
-          <a href="#contact">Hyderabad</a>
-          <a href="#contact">Pune & Chennai</a>
-        </div>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <div class="container">
-        <p>© 2025 AURA Interiors. All rights reserved.</p>
-        <p>Designed with ♥ for spaces that matter.</p>
-      </div>
-    </div>
-  </footer>
-
-  <script src="js/script.js"></script>
+<div id="toast"></div>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
 </body>
 </html>
